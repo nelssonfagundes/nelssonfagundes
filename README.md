@@ -1,8 +1,8 @@
 # Olá, eu sou o Nelson Fagundes 👋
 
-Desenvolvedor web em formação (DevClub, Full Stack) e freelancer desde 2024. Crio sites, landing pages e automações com IA para empresas de todo o Brasil.
+Desenvolvedor Web Full Stack formado pelo DevClub e freelancer desde 2024. Crio sites, landing pages e automações com IA para empresas de todo o Brasil.
 
-- 💻 Estudando: JavaScript, React e Node.js
+- 💻 Trabalho com: JavaScript, React e Node.js
 - 🤖 Automação com IA: agentes de WhatsApp e fluxos no n8n
 - 📈 Também faço tráfego pago e social media
 - 🌎 Buscando vaga de desenvolvedor (home office)
